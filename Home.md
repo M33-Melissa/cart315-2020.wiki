@@ -8,8 +8,7 @@ The game's idea is constructed around the platform generation mechanic. It's enc
 * Are the players incline to spam click and explore?
 * Does the fact that there's no losing condition affect the playability of the game?
 
-
-
+### Playtest Response
 * Players had a sense of safety of always being able to land on something. 
 * Some found the generative aspect satisfying.
 * There was a learning curve to using the mouse click in a spamming manner to form a path.
