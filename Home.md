@@ -3,7 +3,7 @@ This is my game design journal
 
 ## Prototype 1
 
-The game's idea is constructed around the platform generation mechanic. It's encouraging the player to explore and do whatever they want. 
+The game's idea is constructed around the platform generation mechanic. It's encouraging the player to explore and do whatever they want. Third person view, WASD to move around, space to jump, mouse click to create a platform underneath the character.
 * Is it reassuring to jump into the unknown, but always have a spot to land onto?
 * Are the players incline to spam click and explore?
 * Does the fact that there's no losing condition affect the playability of the game?
