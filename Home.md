@@ -9,10 +9,10 @@ The game's idea is constructed around the platform generation mechanic. It's enc
 * Does the fact that there's no losing condition affect the playability of the game?
 
 
-Players had a sense of safety of always being able to land on something. 
-Some found the generative aspect satisfying.
-There was a learning curve to using the mouse click in a spamming manner to form a path.
-Suggestion of a mouse click hold to spam platforms instead of spam clicking.
-Make gradient effects with the randomized colors.
-Adding Camera controls and Zoom in/out.
-Make the platforms different shapes (more 3D if the player uses the platform to 3D sculpt the world).
+* Players had a sense of safety of always being able to land on something. 
+* Some found the generative aspect satisfying.
+* There was a learning curve to using the mouse click in a spamming manner to form a path.
+* Suggestion of a mouse click hold to spam platforms instead of spam clicking.
+* Make gradient effects with the randomized colors.
+* Adding Camera controls and Zoom in/out.
+* Make the platforms different shapes (more 3D if the player uses the platform to 3D sculpt the world).
