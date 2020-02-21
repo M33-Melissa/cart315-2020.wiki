@@ -12,3 +12,11 @@ WASD to move, Mouse movement controls the camera, mouse click to interact with b
 
 
 ### Playtest Response/Suggestions
+
+* Treasure hunt would be interesting (needle in a haystack) one out of all the balls falling is a collectable that triggers an event.
+* Emerging behavior where players start jumping over the balls because they have colliders.
+* Inside the ball-pit there's a realistic feeling of being buried.
+* The camera isn't very intuitive, especially since you have to click on the buttons but the movement of the mouse also rotates the camera. Maybe a static camera would be more intuitive.
+* The platforms makes it feel like a game, gives players something to do, also a small challenge. Adds intuitive direction of actions.
+* It reacts like you expect it to
+* Childlike reminiscing behavior.
