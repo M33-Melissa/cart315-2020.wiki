@@ -6,7 +6,7 @@ WASD to move, SPACE to jump, Click (Left mouse button) to kick nearby objects. O
 
 * Would it be interesting to pursue variants between levels/floors? For example, a different shape or color for a feeling of progression.
 * Are the controls clear? Are the camera movements smooth enough?
-* Are players following the arrow to attain the objective? Or is spamming mechanics more fun?
+* Are players following the arrow to attain the objective? Or is spamming mechanics more entertaining?
 * Is it too easy to find the dog? Does the arrow make it too easy?
 
 ### Playtest Response/Suggestions
