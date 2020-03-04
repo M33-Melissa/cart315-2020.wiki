@@ -1,4 +1,5 @@
 Keeping the idea of a generative ball-pit, adding falling platforms and an objective to attain. A Dog to find in the ball-pit, finding it makes the platform fall down onto the next level while adding to the number of balls every level. An arrow appears on top of the player on an interval to direct them towards the objective.
+
 WASD to move, SPACE to jump. Objective: Find the dog.
 
 ### Playtest Questions
