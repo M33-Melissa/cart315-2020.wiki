@@ -11,10 +11,16 @@ WASD to move, SPACE to jump, Click (Left mouse button) to kick nearby objects. O
 
 ### Playtest Response/Suggestions
 
-*
-*
-*
-*
+* Less subtle ball increase
+* Maybe a slight change in size. Relying colors to functions. 
+Number on the balls. 
+Environment change. Towards the middle of the earch, lava. 
+* Conveys well the ball-pit 
+* Some like the arrow. Others find it difficult 
+* Engaged by the search 
+* some feel it's too easy. But others like the casual search 
+* Sound effects 
+* feels like it's dragging out 
 
 
 ### Group Reflections
