@@ -10,3 +10,14 @@ WASD to move, SPACE to jump, Click (Left mouse button) to kick nearby objects. O
 * Is it too easy to find the dog? Does the arrow make it too easy?
 
 ### Playtest Response/Suggestions
+
+*
+*
+*
+*
+
+
+### Group Reflections
+
+*
+*
